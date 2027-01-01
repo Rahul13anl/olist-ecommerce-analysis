@@ -56,9 +56,9 @@ The data files are not stored in this repository. Download them and place the CS
 6. Seasonality: November 2017 peak [R$ 9,87,765.37]. Recommendation: plan stock and staffing early.
 
 ## Dashboard Preview
-![Dashboard screenshot 1](olist-ecommerce-analysis/images/Screenshot%202026-10-03%20101403.png)
+![Dashboard screenshot 1](olist-ecommerce-analysis/images/Screenshot%202026-11-12%20101403.png)
 
-![Dashboard screenshot 2](olist-ecommerce-analysis/images/Screenshot%202026-10-03%20101415.png)
+![Dashboard screenshot 2](olist-ecommerce-analysis/images/Screenshot%202026-11-12%20101415.png)
 
 ## Limitations
 - 2016-2018 sample, not current.
